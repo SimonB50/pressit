@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>press.it</title>
+    <link rel="stylesheet" href="public/css/index.css" />
+  </head>
+  <body>
+    <div class="title-container">
+      <h1>press.it</h1>
+      <p>Simple app to transform any device to a button</p>
+    </div>
+    <div class="action-container">
+      <div class="join-session">
+        <input id="join-session-id" type="text" placeholder="Enter session ID" minlength="6" maxlength="7" />
+        <button id="join-session">Join</button>
+      </div>
+      <div class="create-session">
+        <a href="/host" target="_blank"><button>Create session</button></a>
+      </div>
+    </div>
+    <script type="module" src="./public/js/index.js"></script>
+  </body>
+</html>

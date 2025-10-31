@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Host | press.it</title>
+  <link rel="stylesheet" href="public/css/host.css" />
+</head>
+
+<body>
+  <div class="title-container">
+    <h1>press.it</h1>
+    <p>
+      Hosting new button session<br />
+      PIN: <span id="session-pin">000000</span>
+    </p>
+  </div>
+  <div class="button-container">
+    <div class="controller-container">
+      <button id="start-timer">Start timer</button>
+      <button id="reset-timer">Reset</button>
+      <button id="auto-block">Auto block</button>
+    </div>
+    <div id="button-display"></div>
+    <div class="timer-container">
+      <span>Click 'Start Timer' to begin!</span>
+      <div></div>
+    </div>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="./public/js/host.js"></script>
+</body>
+
+</html>
